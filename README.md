@@ -75,7 +75,7 @@ The Qibla is the direction from your location to the Kaaba in Makkah, displayed 
 
 ## 📄 License
 
-**GNU General Public License v3.0** (GNU GPLv3) **🄯 All Lights returned** [postsonde](https://github.com/postsonde)
+**GNU General Public License v3.0** (GNU GPLv3) **🄯 All Lights returned** [postsonde](https://postsonde.github.io)
 
 ---
 
@@ -94,3 +94,4 @@ Part of a collection of minimalist Islamic terminal apps styled in the Dracula d
 | **[quran-tui](https://github.com/postsonde/quran-tui.git)** | `quran` | Study the Holy Quran with 100+ translations, side-by-side view & bookmarks |
 | **[asma-tui](https://github.com/postsonde/asma-tui.git)** | `asma` | Learn the 99 Names of Allah with flashcards, streak quiz & directory |
 
+`[Status: Active | postsonde.github.io | License: GNU GPLv3 | Protocol: Simulated Gemini/Web Hybrid]`
