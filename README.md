@@ -1,5 +1,5 @@
 # 🕌 Salah
-> **⚡ RAW INTERFACE // postsonde**<br>
+> **⚡ RAW INTERFACE // postsonde·**<br>
 > A sleek terminal user interface (TUI) for Islamic prayer times mapping the sun path across the horizon built with [Textual](https://textualize.io) and styled in the **Dracula** theme.
 
 ![Salah TUI Screenshot](screenshot.png)
