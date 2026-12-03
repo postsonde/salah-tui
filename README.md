@@ -81,8 +81,9 @@ The Qibla is the direction from your location to the Kaaba in Makkah, displayed 
 ---
 
 ## ☪ Islamic Terminal Suite (Dracula Theme)
+> **⚡ RAW INTERFACE // postsonde·**<br>
+> A minimalist suite of Islamic terminal applications bundle built with Python & [Textual](https://textualize.io), styled in the [Dracula](https://draculatheme.com) dark theme.
 
-Part of a collection of minimalist Islamic terminal apps styled in the Dracula dark theme:
 
 <p align="center">
   <img src="islamic-tui-suite.gif" alt="Islamic Terminal Suite Demo" width="85%" />
