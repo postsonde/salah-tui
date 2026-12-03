@@ -19,7 +19,8 @@ Salah renders a live 24-hour astronomical arc below the prayer table using Unico
 
 ## 📦 Installation
 
-Install globally in an isolated environment using [pipx](https://pypa.io):
+![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
+![Shell](https://img.shields.io/badge/Shell-50FA7B) [![PyPI](https://img.shields.io/pypi/v/salah-tui?color=1E40AF&logo=pypi&logoColor=FFD43B)](https://pypi.org/project/salah-tui/) Install globally in an isolated environment using [pipx](https://pypa.io):
 
 ```bash
 pipx install salah-tui
