@@ -1,6 +1,6 @@
 # 🕌 Salah
-
-A sleek terminal user interface (TUI) for Islamic prayer times mapping the sun path across the horizon built with [Textual](https://textualize.io) and styled in the **Dracula** theme.
+> **⚡ RAW INTERFACE // postsonde**
+> A sleek terminal user interface (TUI) for Islamic prayer times mapping the sun path across the horizon built with [Textual](https://textualize.io) and styled in the **Dracula** theme.
 
 ![Salah TUI Screenshot](screenshot.png)
 
@@ -76,10 +76,6 @@ The Qibla is the direction from your location to the Kaaba in Makkah, displayed 
 ## 📄 License
 
 * [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)  **🄯** ![All Lights Returned](https://img.shields.io/badge/All%20Lights%20Returned-D4AF37) **©** [postsonde](https://postsonde.github.io)·
-
----
-
-<p align="center"><code>Status: Active | postsonde.github.io | License: GNU GPLv3 | Simulated Gemini/Web Hybrid</code></p>
 
 ---
 
