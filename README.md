@@ -30,6 +30,9 @@ pipx install salah-tui
 
 Launch the application from anywhere in your terminal:
 
+![Bash](https://img.shields.io/badge/Bash-000000?logo=gnubash&logoColor=50FA7B)
+![Shell](https://img.shields.io/badge/Shell-50FA7B)
+
 ```bash
 salah
 ```
